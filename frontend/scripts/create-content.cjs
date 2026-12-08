@@ -800,12 +800,12 @@ const settings = {
     address: sourceContact.plantAddress,
     addressNote:
       'Please confirm the current visit and dispatch address with the team before travelling.',
-    phone: '+91 88263 81381',
-    phoneHref: 'tel:+918826381381',
+    phone: '+91 87503 81381',
+    phoneHref: 'tel:+918750381381',
     phones: [
-      { number: '+91 88263 81381', href: 'tel:+918826381381' },
-      { number: '+91 95403 81381', href: 'tel:+919540381381' },
       { number: '+91 87503 81381', href: 'tel:+918750381381' },
+      { number: '+91 95403 81381', href: 'tel:+919540381381' },
+      { number: '+91 88263 81381', href: 'tel:+918826381381' },
     ],
     email: 'parasprintssolutions@gmail.com',
     emailHref: 'mailto:parasprintssolutions@gmail.com',
